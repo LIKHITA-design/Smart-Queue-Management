@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peak Hour Analysis</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Municipal Corporation</h1>
+        <p>Peak Hour Analysis</p>
+    </header>
+
+    <main class="token-form">
+
+        <h2>Hourly Token Analysis</h2>
+
+        {% if peak_data %}
+
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Number of Tokens</th>
+            </tr>
+
+            {% for item in peak_data %}
+            <tr>
+                <td>{{ item.time }}</td>
+                <td>{{ item.total }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <h3>
+            Busiest Hour: {{ peak_data[0].time }}
+        </h3>
+
+        <p>
+            Total Tokens: {{ peak_data[0].total }}
+        </p>
+
+        {% else %}
+
+        <p>No token data available yet.</p>
+
+        {% endif %}
+
+        <p><a href="/">Back to Home</a></p>
+
+    </main>
+
+</body>
+</html>

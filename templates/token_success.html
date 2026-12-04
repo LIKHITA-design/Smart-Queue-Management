@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Token Generated Successfully</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Municipal Corporation</h1>
+        <p>Smart Queue Management System</p>
+    </header>
+
+    <main class="token-form success-page">
+
+        <div class="success-icon">✓</div>
+
+        <h2>Token Generated Successfully!</h2>
+
+        <p class="success-message">
+            Your token has been generated successfully.
+        </p>
+
+        <div class="token-number-box">
+            <p>Your Token Number</p>
+            <h1>#{{ token_number }}</h1>
+        </div>
+
+        <div class="token-details">
+            <p><strong>Citizen Name:</strong> {{ name }}</p>
+            <p><strong>Selected Service:</strong> {{ service }}</p>
+        </div>
+
+        <p>Please visit the counter when your token is called.</p>
+
+        <div class="success-buttons">
+            <a href="/" class="success-home-button">Back to Home</a>
+
+            <a href="/queue" class="success-queue-button">View Live Queue</a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Smart Queue Management System | Municipal Corporation</p>
+    </footer>
+
+</body>
+</html>

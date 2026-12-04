@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Token</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <header>
+        <h1>Municipal Corporation</h1>
+        <p>Smart Queue Management System</p>
+    </header>
+
+    <main class="token-form">
+
+        {% if office_closed %}
+
+        <div class="office-notice">
+            <h2>Office Currently Closed</h2>
+            <p>Token generation is unavailable right now.</p>
+            <a href="/">Back to Home</a>
+        </div>
+
+        {% else %}
+
+        <h2>Generate Your Token</h2>
+        <p>Enter your details and select a municipal service.</p>
+
+        <form action="/generate-token" method="POST">
+
+            <label>Citizen Name</label>
+            <input type="text" name="name"
+                   placeholder="Enter your name" required>
+
+            <label>Select Service</label>
+
+            <select name="service" required>
+                <option value="">Choose a service</option>
+
+                <option value="Property Tax"
+                {% if selected_service == "Property Tax" %}selected{% endif %}>
+                    Property Tax
+                </option>
+
+                <option value="Birth & Death Certificate"
+                {% if selected_service == "Birth & Death Certificate" %}selected{% endif %}>
+                    Birth & Death Certificate
+                </option>
+
+                <option value="Trade Licence"
+                {% if selected_service == "Trade Licence" %}selected{% endif %}>
+                    Trade Licence
+                </option>
+
+                <option value="Building Permission"
+                {% if selected_service == "Building Permission" %}selected{% endif %}>
+                    Building Permission
+                </option>
+
+                <option value="General Grievance"
+                {% if selected_service == "General Grievance" %}selected{% endif %}>
+                    General Grievance
+                </option>
+            </select>
+
+            <button type="submit">Generate Token</button>
+
+        </form>
+
+        {% endif %}
+
+    </main>
+
+    <footer>
+        <p>Smart Queue Management System | Municipal Corporation</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Municipal Corporation</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Municipal Corporation</h1>
+        <p>Smart Queue Management System</p>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="#services">Our Services</a>
+            <a href="#about">About</a>
+            <a href="/queue">Live Queue</a>
+            <a href="/admin">Admin Dashboard</a>
+        </nav>
+    </header>
+
+    {% if office_closed %}
+    <div class="closure-notice">
+        <h3>Office Currently Closed!</h3>
+        <p>Sorry! The Municipal Corporation office is currently closed.</p>
+        <p>Online token generation is temporarily unavailable.</p>
+    </div>
+    {% endif %}
+
+    <section class="welcome">
+
+        <h2>Welcome to Municipal Corporation</h2>
+
+        <p>Save your time with online token generation.</p>
+
+        <p>A simple and smart way to manage your office visits.</p>
+
+        <a href="#services" class="welcome-button">
+            Explore Our Services
+        </a>
+
+    </section>
+
+    <section class="services" id="services">
+
+        <h2>Our Municipal Services</h2>
+
+        <p>Select a service to generate your online token.</p>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <div class="service-icon">🏠</div>
+                <h3>Property Tax</h3>
+                <p>Enquiry regarding property tax payments.</p>
+                <a href="/token?service=Property%20Tax">
+                    <button {% if office_closed %}disabled{% endif %}>
+                        Get Token
+                    </button>
+                </a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📜</div>
+                <h3>Birth & Death Certificate</h3>
+                <p>Enquiry and assistance for certificates.</p>
+                <a href="/token?service=Birth%20%26%20Death%20Certificate">
+                    <button {% if office_closed %}disabled{% endif %}>
+                        Get Token
+                    </button>
+                </a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🏪</div>
+                <h3>Trade Licence</h3>
+                <p>Information regarding trade licences.</p>
+                <a href="/token?service=Trade%20Licence">
+                    <button {% if office_closed %}disabled{% endif %}>
+                        Get Token
+                    </button>
+                </a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🏗️</div>
+                <h3>Building Permission</h3>
+                <p>Enquiry about building approvals.</p>
+                <a href="/token?service=Building%20Permission">
+                    <button {% if office_closed %}disabled{% endif %}>
+                        Get Token
+                    </button>
+                </a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📝</div>
+                <h3>General Grievance</h3>
+                <p>Submit complaints and general enquiries.</p>
+                <a href="/token?service=General%20Grievance">
+                    <button {% if office_closed %}disabled{% endif %}>
+                        Get Token
+                    </button>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2>About Our System</h2>
+
+        <p>
+            Our Smart Queue Management System helps citizens
+            generate tokens online and reduce unnecessary waiting
+            at municipal offices.
+        </p>
+
+    </section>
+
+    <footer>
+        <p>Smart Queue Management System | Municipal Corporation</p>
+    </footer>
+
+</body>
+</html>

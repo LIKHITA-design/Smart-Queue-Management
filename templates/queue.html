@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Queue</title>
+
+    <!-- Automatically refresh every 10 seconds -->
+    <meta http-equiv="refresh" content="10">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Municipal Corporation</h1>
+        <p>Smart Queue Management System</p>
+        <h2>Live Queue Management</h2>
+    </header>
+
+    <main class="token-form queue-page">
+
+        <h2>Today's Queue</h2>
+        <p>View the list of citizens waiting for municipal services.</p>
+
+        {% if tokens %}
+
+        <div class="queue-table-container">
+            <table>
+                <tr>
+                    <th>Token No.</th>
+                    <th>Citizen Name</th>
+                    <th>Service</th>
+                    <th>Time</th>
+                </tr>
+
+                {% for token in tokens %}
+                <tr>
+                    <td><strong>#{{ token['token_number'] }}</strong></td>
+                    <td>{{ token['name'] }}</td>
+                    <td>{{ token['service'] }}</td>
+                    <td>{{ token['created_at'] }}</td>
+                </tr>
+                {% endfor %}
+
+            </table>
+        </div>
+
+        {% else %}
+
+        <div class="empty-queue">
+            <h3>No Tokens Available</h3>
+            <p>No tokens have been generated today.</p>
+        </div>
+
+        {% endif %}
+
+        <p class="queue-home-link">
+            <a href="/">Back to Home</a>
+        </p>
+
+        <p class="refresh-info">Queue automatically refreshes every 10 seconds.</p>
+
+    </main>
+
+    <footer>
+        <p>Smart Queue Management System | Municipal Corporation</p>
+    </footer>
+
+</body>
+</html>

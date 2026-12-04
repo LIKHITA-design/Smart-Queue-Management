@@ -1,0 +1,798 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f3f6fa;
+    color: #263445;
+}
+
+header {
+    background-color: #173b67;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 45px 15px;
+    background-color: #e3edf8;
+}
+
+.welcome h2 {
+    color: #173b67;
+}
+
+.services {
+    padding: 30px 6%;
+    text-align: center;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.service-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.service-card h3 {
+    color: #173b67;
+}
+
+.service-card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+.about {
+    text-align: center;
+    padding: 35px 15px;
+    background-color: #e3edf8;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+footer {
+    background-color: #173b67;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}
+.service-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.10);
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.service-card button {
+    background: #173b67;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 7px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+.service-card button:hover {
+    background: #28649e;
+}
+.token-form {
+    background: white;
+    max-width: 450px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.token-form label {
+    display: block;
+    text-align: left;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+.token-form input,
+.token-form select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.token-form button {
+    width: 100%;
+    margin-top: 25px;
+    background: #173b67;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.office-notice {
+    background: #ffe6e6;
+    color: #a30000;
+    text-align: center;
+    padding: 20px;
+    margin: 25px auto;
+    max-width: 750px;
+    border-radius: 10px;
+    border: 1px solid #ffb3b3;
+}
+
+.office-notice h2 {
+    margin-bottom: 10px;
+}
+/* Admin Dashboard Design */
+
+.admin-dashboard {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+.admin-dashboard > h2 {
+    color: #173b67;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.admin-dashboard > p {
+    text-align: center;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.10);
+    border-top: 5px solid #28649e;
+}
+
+.dashboard-card h3 {
+    color: #173b67;
+    font-size: 18px;
+}
+
+.dashboard-number {
+    font-size: 30px;
+    font-weight: bold;
+    color: #28649e;
+    margin-top: 15px;
+}
+
+.dashboard-section {
+    background: white;
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    overflow-x: auto;
+}
+
+.dashboard-section h2 {
+    color: #173b67;
+    margin-bottom: 20px;
+}
+
+.admin-dashboard table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-dashboard th {
+    background: #173b67;
+    color: white;
+    padding: 13px;
+}
+
+.admin-dashboard td {
+    padding: 13px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.dashboard-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.dashboard-links a {
+    background: #173b67;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.dashboard-links a:hover {
+    background: #28649e;
+}
+.closure-notice {
+    background-color: #ffe5e5;
+    color: #b00020;
+    border: 2px solid #b00020;
+    padding: 18px;
+    margin: 20px auto;
+    width: 85%;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.closure-notice h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.closure-notice p {
+    margin: 5px;
+    font-size: 16px;
+}
+.progress-container {
+    width: 100%;
+    height: 18px;
+    background-color: #dce6f1;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: #1769aa;
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+.token-progress {
+    width: 100%;
+    height: 18px;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.token-progress::-webkit-progress-bar {
+    background-color: #dce6f1;
+    border-radius: 10px;
+}
+
+.token-progress::-webkit-progress-value {
+    background-color: #1769aa;
+    border-radius: 10px;
+}
+
+.token-progress::-moz-progress-bar {
+    background-color: #1769aa;
+    border-radius: 10px;
+}
+.chart-container {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+
+.chart-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.chart-label {
+    width: 65px;
+    font-size: 14px;
+}
+
+.chart-track {
+    flex: 1;
+    height: 20px;
+    background: #e5edf5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.chart-bar {
+    height: 100%;
+    background: #1769aa;
+    border-radius: 10px;
+}
+
+.chart-value {
+    width: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+.chart-progress {
+    width: 100%;
+    height: 20px;
+    appearance: none;
+    border: none;
+}
+
+.chart-progress::-webkit-progress-bar {
+    background: #e5edf5;
+    border-radius: 10px;
+}
+
+.chart-progress::-webkit-progress-value {
+    background: #1769aa;
+    border-radius: 10px;
+}
+
+.chart-progress::-moz-progress-bar {
+    background: #1769aa;
+    border-radius: 10px;
+}
+/* Token Generation Page */
+
+.token-form {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.token-form h2 {
+    color: #102a43;
+    text-align: center;
+}
+
+.token-form p {
+    text-align: center;
+    color: #52677d;
+}
+
+.token-form label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    color: #102a43;
+    font-weight: bold;
+}
+
+.token-form input,
+.token-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b8cde0;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background: #f4f8fc;
+}
+
+.token-form button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    background: #123b63;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.token-form button:hover {
+    background: #1769aa;
+}
+
+.office-notice {
+    text-align: center;
+    padding: 20px;
+    background: #fff0f0;
+    border-radius: 10px;
+}
+/* Live Queue Page */
+
+.queue-page {
+    max-width: 900px;
+    width: 90%;
+    box-sizing: border-box;
+}
+
+.queue-table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+.queue-page table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.queue-page th {
+    background: #123b63;
+    color: white;
+    padding: 14px;
+}
+
+.queue-page td {
+    padding: 13px;
+    text-align: center;
+    border-bottom: 1px solid #dce6f0;
+    color: #243b53;
+}
+
+.queue-page tr:nth-child(even) {
+    background: #edf5fc;
+}
+
+.queue-page tr:hover {
+    background: #dceeff;
+}
+
+.empty-queue {
+    background: #edf5fc;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.queue-home-link {
+    margin-top: 25px;
+}
+
+.queue-home-link a {
+    color: #1769aa;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.refresh-info {
+    font-size: 13px;
+    color: #52677d;
+}
+/* Token Success Page */
+
+.success-page {
+    text-align: center;
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    line-height: 65px;
+    margin: 0 auto 15px;
+    background: #d9f5e5;
+    color: #16834a;
+    border-radius: 50%;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.success-message {
+    color: #16834a;
+    font-weight: bold;
+}
+
+.token-number-box {
+    background: #eaf4ff;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 10px;
+}
+
+.token-number-box h1 {
+    color: #123b63;
+    font-size: 40px;
+}
+
+.token-details {
+    background: #f4f8fc;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.success-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.success-buttons a {
+    padding: 12px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.success-home-button {
+    background: #123b63;
+    color: white;
+}
+
+.success-queue-button {
+    background: #dceeff;
+    color: #123b63;
+}
+/* Admin Dashboard Improvements */
+
+.admin-dashboard {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.admin-dashboard > h2 {
+    color: #123b63;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-top: 4px solid #1769aa;
+}
+
+.dashboard-card h3 {
+    color: #123b63;
+}
+
+.dashboard-number {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1769aa;
+}
+
+.token-progress {
+    width: 100%;
+    height: 16px;
+    accent-color: #1769aa;
+}
+
+.dashboard-section {
+    background: white;
+    padding: 22px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+.dashboard-section h2 {
+    color: #123b63;
+}
+
+.dashboard-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.dashboard-section th {
+    background: #123b63;
+    color: white;
+    padding: 12px;
+}
+
+.dashboard-section td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #dce6f0;
+}
+
+.chart-container {
+    background: #f4f8fc;
+    padding: 18px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.chart-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.chart-label {
+    width: 75px;
+    color: #123b63;
+}
+
+.chart-track {
+    flex: 1;
+}
+
+.chart-progress {
+    width: 100%;
+    height: 18px;
+    accent-color: #1769aa;
+}
+
+.chart-value {
+    width: 25px;
+    font-weight: bold;
+    color: #123b63;
+}
+
+.dashboard-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.dashboard-links a {
+    background: #123b63;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.dashboard-links a:hover {
+    background: #1769aa;
+}
+/* Homepage Improvements */
+
+.welcome {
+    text-align: center;
+    padding: 55px 20px;
+    background: #eaf4ff;
+}
+
+.welcome h2 {
+    color: #123b63;
+    font-size: 30px;
+}
+
+.welcome p {
+    color: #52677d;
+}
+
+.welcome-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 13px 22px;
+    background: #123b63;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.welcome-button:hover {
+    background: #1769aa;
+}
+
+.services {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.services h2,
+.about h2 {
+    color: #123b63;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.service-card {
+    background: white;
+    padding: 25px 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-top: 4px solid #1769aa;
+}
+
+.service-icon {
+    font-size: 35px;
+}
+
+.service-card h3 {
+    color: #123b63;
+}
+
+.service-card p {
+    color: #52677d;
+}
+
+.service-card button {
+    background: #123b63;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.service-card button:hover {
+    background: #1769aa;
+}
+
+.service-card button:disabled {
+    background: #8999a8;
+    cursor: not-allowed;
+}
+
+.about {
+    text-align: center;
+    padding: 40px 20px;
+    background: #eaf4ff;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.7;
+}
